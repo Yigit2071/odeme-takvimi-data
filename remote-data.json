@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "tufe12mAvg": {
     "period": "2026-11",
     "rate": 31.13
   },
   "fx": {
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "rates": {
-      "USD": 51.0205,
-      "EUR": 55.3512
+      "USD": 51.0695,
+      "EUR": 55.4861
     }
   },
   "services": [
